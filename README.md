@@ -5,6 +5,7 @@ Overview - The code files automate the risk calculation of any given dataset. In
 Code information - GaussianCopula.py contains all the calculations, and the database_access.py file contains all the database accesses needed to run GaussianCopula.py 
 
 Database information - cs-124349-peerj_2026.zip file contains a running database backup. This can be used to run the code
+DOI for the database file is 10.5281/zenodo.19158461
 
 How to configure - 
 1. Create a folder in a known location (example  D:/abc folder)
